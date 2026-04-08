@@ -50,7 +50,7 @@ This project aims to analyze sales data to identify key factors affecting profit
 
 ## 📊 Dashboard Preview
 
-![Dashboard Preview](dashboard/dashboard_preview.png)
+![Dashboard Preview](dashboard/sales_dashboard(preview).png)
 
 ---
 
